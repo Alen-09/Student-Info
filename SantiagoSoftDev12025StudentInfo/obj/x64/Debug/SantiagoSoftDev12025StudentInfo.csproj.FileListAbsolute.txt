@@ -1,0 +1,11 @@
+C:\Users\STUDENT - 06\source\repos\SantiagoSoftDev12025StudentInfo\bin\x64\Debug\SoftDev1DB.accdb
+C:\Users\STUDENT - 06\source\repos\SantiagoSoftDev12025StudentInfo\bin\x64\Debug\SantiagoSoftDev12025StudentInfo.exe.config
+C:\Users\STUDENT - 06\source\repos\SantiagoSoftDev12025StudentInfo\bin\x64\Debug\SantiagoSoftDev12025StudentInfo.exe
+C:\Users\STUDENT - 06\source\repos\SantiagoSoftDev12025StudentInfo\bin\x64\Debug\SantiagoSoftDev12025StudentInfo.pdb
+C:\Users\STUDENT - 06\source\repos\SantiagoSoftDev12025StudentInfo\obj\x64\Debug\SantiagoSoftDev12025StudentInfo.csproj.AssemblyReference.cache
+C:\Users\STUDENT - 06\source\repos\SantiagoSoftDev12025StudentInfo\obj\x64\Debug\SantiagoSoftDev12025StudentInfo.Form1.resources
+C:\Users\STUDENT - 06\source\repos\SantiagoSoftDev12025StudentInfo\obj\x64\Debug\SantiagoSoftDev12025StudentInfo.Properties.Resources.resources
+C:\Users\STUDENT - 06\source\repos\SantiagoSoftDev12025StudentInfo\obj\x64\Debug\SantiagoSoftDev12025StudentInfo.csproj.GenerateResource.cache
+C:\Users\STUDENT - 06\source\repos\SantiagoSoftDev12025StudentInfo\obj\x64\Debug\SantiagoSoftDev12025StudentInfo.csproj.CoreCompileInputs.cache
+C:\Users\STUDENT - 06\source\repos\SantiagoSoftDev12025StudentInfo\obj\x64\Debug\SantiagoSoftDev12025StudentInfo.exe
+C:\Users\STUDENT - 06\source\repos\SantiagoSoftDev12025StudentInfo\obj\x64\Debug\SantiagoSoftDev12025StudentInfo.pdb
